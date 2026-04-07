@@ -10,6 +10,7 @@ From researching fundamental Machine Learning algorithms to orchestrating modern
 
 #### 🏗️ Data Engineering & Cloud Lakehouses
 * **[E-Commerce AWS Data Lakehouse](https://github.com/jhonatangs/olist-lakehouse)**: An enterprise-grade Medallion architecture built on AWS provisioned entirely with Terraform (IaC). Features CDC ingestion (DMS), PySpark/Glue processing handling complex deduplication into Apache Iceberg (ACID) tables, and serverless analytics with Amazon Athena, fully orchestrated by Apache Airflow.
+* **[Serverless Financial Data Lakehouse](https://github.com/jhonatangs/financial-lake-serveless)**: A 100% serverless, event-driven architecture on AWS. Ingests crypto and stock market data via AWS Lambda and SQS (with DLQ/Partial Batch Response), processes it using Pandas and AWS Data Wrangler, and persists into **Apache Iceberg** tables via Amazon Athena. Fully provisioned with **Terraform** (IaC) and deployed using a **GitHub Actions** matrix strategy.
 * **[Brasileirão Data Lakehouse & AI](https://github.com/jhonatangs/brasileirao-pipeline)**: An end-to-end sports analytics platform combining a local DuckDB/dbt Lakehouse, Apache Airflow orchestration, and an NL2SQL AI Agent with long-term memory (Mem0).
 * **[Pokémon AI Lakehouse](https://github.com/jhonatangs/pokemon-ai-lakehouse-ml-pipeline)**: A complete Medallion Architecture pipeline extracting data via PokéAPI to train and serve an ML classifier using PySpark, Airflow, and FastAPI.
 
@@ -25,10 +26,10 @@ From researching fundamental Machine Learning algorithms to orchestrating modern
 
 ### 🛠️ Tech Stack
 
-* **Cloud & Data Engineering:** AWS (S3, Glue, Athena, DMS), Terraform (IaC), Apache Airflow, Apache Iceberg, PySpark, dbt, DuckDB, Medallion Architecture.
+* **Cloud & Data Engineering:** AWS (Lambda, S3, SQS, Glue, Athena, DMS), GCP (GCS, BigQuery, Cloud Functions, Cloud Run), Terraform (IaC), Apache Airflow, Apache Iceberg, PySpark, dbt, DuckDB, Medallion Architecture, Event-Driven Architecture.
 * **AI & LLMs:** LangGraph, LangChain, OpenRouter, Prompt Engineering, RAG, Qdrant, Vector DBs, ReAct Pattern.
-* **Programming & Backend:** Python, FastAPI, Object-Oriented Programming (OOP), Web Scraping (BeautifulSoup, curl_cffi), SQL.
-* **Machine Learning:** scikit-learn, PyTorch, Hugging Face, NLP.
+* **Programming & Backend:** Python (Pandas, awswrangler), FastAPI, Object-Oriented Programming (OOP), Web Scraping (BeautifulSoup, curl_cffi), SQL.
+* **Machine Learning & CI/CD:** scikit-learn, PyTorch, Hugging Face, NLP, GitHub Actions, Docker.
 
 ---
 📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/jhonatan-gomes-de-souza-554672159/)
