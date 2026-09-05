@@ -22,6 +22,10 @@ From researching fundamental Machine Learning algorithms to orchestrating modern
 * **[SciSci-BERT (Computer Science Network)](https://github.com/jhonatangs/scisci-bert)**: My Bachelor's thesis project. A Data Science pipeline mapping the Brazilian CS community using NLP (SciBERT), OpenAlex, and Network Analysis.
 * **[SLSDT (Python Package)](https://github.com/jhonatangs/slsdt)**: A published scikit-learn compatible library for inducing Oblique Decision Trees using Stochastic Local Search (LAHC).
 
+### 🤖 AI-Assisted Development Infrastructure
+* **[ai-workflow-template](https://github.com/jhonatangs/ai-workflow-template)**: A universal, stack-agnostic template enforcing deterministic, high-quality output and cross-agent handoffs for AI models using the File System as an API.
+* **[zsh-ai-workflow](https://github.com/jhonatangs/zsh-ai-workflow)**: A strictly parameterized Zsh CLI router to orchestrate autonomous AI agents (Antigravity, OpenCode, Aider, OpenHands) directly from the Linux terminal.
+
 ---
 
 ### 🛠️ Tech Stack
