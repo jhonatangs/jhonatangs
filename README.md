@@ -1,39 +1,42 @@
-# Hi there, I'm Jhonatan! 👋
+### 👋 Hello, I'm Jhonatan
 
-I'm a **Data, Machine Learning & AI Engineer** passionate about bridging the gap between robust data infrastructure and autonomous artificial intelligence. I specialize in building end-to-end Data Lakehouses and designing autonomous AI agents that can reason, write code, and query databases to solve complex problems.
-
-From researching fundamental Machine Learning algorithms to orchestrating modern Medallion Architectures (AWS, Airflow, dbt, Spark) and Multi-Agent Systems (LangGraph, ReAct), I love building systems from scratch.
+A Data & Software Engineer with a B.S. in Computer Science (UFOP), focused on building scalable ETL/ELT pipelines, robust backend systems, and deterministic AI-assisted workflows. With production experience across AWS and GCP environments, I bridge data engineering, machine learning, and DevOps to deliver reliable, high-impact data products.
 
 ---
 
-### 🧠 Featured Projects
-
-#### 🏗️ Data Engineering & Cloud Lakehouses
-* **[E-Commerce AWS Data Lakehouse](https://github.com/jhonatangs/olist-lakehouse)**: An enterprise-grade Medallion architecture built on AWS provisioned entirely with Terraform (IaC). Features CDC ingestion (DMS), PySpark/Glue processing handling complex deduplication into Apache Iceberg (ACID) tables, and serverless analytics with Amazon Athena, fully orchestrated by Apache Airflow.
-* **[Serverless Financial Data Lakehouse](https://github.com/jhonatangs/financial-lake-serveless)**: A 100% serverless, event-driven architecture on AWS. Ingests crypto and stock market data via AWS Lambda and SQS (with DLQ/Partial Batch Response), processes it using Pandas and AWS Data Wrangler, and persists into **Apache Iceberg** tables via Amazon Athena. Fully provisioned with **Terraform** (IaC) and deployed using a **GitHub Actions** matrix strategy.
-* **[Brasileirão Data Lakehouse & AI](https://github.com/jhonatangs/brasileirao-pipeline)**: An end-to-end sports analytics platform combining a local DuckDB/dbt Lakehouse, Apache Airflow orchestration, and an NL2SQL AI Agent with long-term memory (Mem0).
-* **[Pokémon AI Lakehouse](https://github.com/jhonatangs/pokemon-ai-lakehouse-ml-pipeline)**: A complete Medallion Architecture pipeline extracting data via PokéAPI to train and serve an ML classifier using PySpark, Airflow, and FastAPI.
-
-#### 🤖 Autonomous AI Agents & RAG
-* **[Data Engineering ReAct Agent](https://github.com/jhonatangs/data-agent)**: A Text-to-SQL AI agent that autonomously explores unknown database schemas and writes precise queries to prevent hallucinations.
-* **[Airflow RAG Expert](https://github.com/jhonatangs/airflow-docs-agent)**: An AI assistant backed by a custom ETL pipeline, LangChain semantic chunking, local FastEmbed models, and Qdrant.
-
-#### 🔬 Machine Learning & Academic Research
-* **[SciSci-BERT (Computer Science Network)](https://github.com/jhonatangs/scisci-bert)**: My Bachelor's thesis project. A Data Science pipeline mapping the Brazilian CS community using NLP (SciBERT), OpenAlex, and Network Analysis.
-* **[SLSDT (Python Package)](https://github.com/jhonatangs/slsdt)**: A published scikit-learn compatible library for inducing Oblique Decision Trees using Stochastic Local Search (LAHC).
-
-### 🤖 AI-Assisted Development Infrastructure
-* **[ai-workflow-template](https://github.com/jhonatangs/ai-workflow-template)**: A universal, stack-agnostic template enforcing deterministic, high-quality output and cross-agent handoffs for AI models using the File System as an API.
-* **[zsh-ai-workflow](https://github.com/jhonatangs/zsh-ai-workflow)**: A strictly parameterized Zsh CLI router to orchestrate autonomous AI agents (Antigravity, OpenCode, Aider, OpenHands) directly from the Linux terminal.
+### 🚀 Core Tech Stack
+* **Languages:** Python, SQL, TypeScript, Bash.
+* **Data Engineering:** Apache Airflow, dbt, Apache Spark, DuckDB, MongoDB, Medallion Architecture.
+* **Cloud Platforms:** AWS (Redshift, Lambda, S3, Glue, SQS), GCP (BigQuery, GCS).
+* **Software Engineering & AI:** FastAPI, Next.js, Autonomous Agents, RAG Systems, Scikit-learn, NLP (SciBERT).
+* **DevOps & Infra:** Terraform, Docker, GitHub Actions (CI/CD), Arch Linux (WSL).
 
 ---
 
-### 🛠️ Tech Stack
-
-* **Cloud & Data Engineering:** AWS (Lambda, S3, SQS, Glue, Athena, DMS), GCP (GCS, BigQuery, Cloud Functions, Cloud Run), Terraform (IaC), Apache Airflow, Apache Iceberg, PySpark, dbt, DuckDB, Medallion Architecture, Event-Driven Architecture.
-* **AI & LLMs:** LangGraph, LangChain, OpenRouter, Prompt Engineering, RAG, Qdrant, Vector DBs, ReAct Pattern.
-* **Programming & Backend:** Python (Pandas, awswrangler), FastAPI, Object-Oriented Programming (OOP), Web Scraping (BeautifulSoup, curl_cffi), SQL.
-* **Machine Learning & CI/CD:** scikit-learn, PyTorch, Hugging Face, NLP, GitHub Actions, Docker.
+### 🏢 Professional Experience
+* **Data Engineer / DevOps @ Beegol:** Automated CI/CD pipelines via GitHub Actions, architected data schema validations using Pandera, and maintained high-availability data ingestion infrastructure.
+* **Data Engineer @ Booster / Rabbot:** Designed and orchestrated complex ETL/ELT pipelines using Airflow and dbt across AWS (Redshift) and GCP (BigQuery), integrating relational and NoSQL (MongoDB) sources.
+* **Previous Roles:** Data Engineering Intern @ Media.Monks (GCP pipelines & Airflow) and Data Intern @ Enacom Group (Machine Learning PoCs & EDA).
 
 ---
-📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/jhonatan-gomes-de-souza-554672159/)
+
+### 💼 Featured Projects
+
+#### ⚙️ Data Engineering & Cloud Architecture
+* [**Pokémon AI Lakehouse & ML Pipeline**](https://github.com/jhonatangs/pokemon-ai-lakehouse-ml-pipeline): A comprehensive multi-layer lakehouse featuring automated DLT ingestion, PySpark processing, and scikit-learn model serving.
+* [**Olist Lakehouse**](https://github.com/jhonatangs/olist-lakehouse): Robust cloud infrastructure managed via Terraform (VPC, EC2, RDS, AWS DMS) paired with PySpark Iceberg merges for advanced data modeling.
+* [**Financial Lake Serverless**](https://github.com/jhonatangs/financial-lake-serveless): A cloud-native, event-driven data lake built on AWS (Lambda, SQS, S3, Glue) and entirely provisioned via Terraform for real-time financial tracking.
+* [**Brasileirão 2026 Pipeline**](https://github.com/jhonatangs/brasileirao-pipeline): An end-to-end system combining custom Python web scraping, Apache Airflow orchestration, and dbt models for sports analytics.
+
+#### 🤖 Software Engineering & AI Systems
+* [**TalkDoc**](https://github.com/jhonatangs/talkdoc): A modular Retrieval-Augmented Generation (RAG) application demonstrating full-stack engineering, combining a Next.js frontend with a robust FastAPI backend for context-aware document interactions.
+* [**AI-Assisted Development Infrastructure**](https://github.com/jhonatangs/zsh-ai-workflow): A strictly parameterized Zsh router (`zsh-ai-workflow`) and an [**architectural template**](https://github.com/jhonatangs/ai-workflow-template) designed to orchestrate autonomous AI agents and manage cross-agent context handoffs directly from the terminal.
+
+#### 🧠 Machine Learning & Research
+* [**SLSDT**](https://github.com/jhonatangs/slsdt): A published, scikit-learn compatible Python package for inducing oblique decision trees using Stochastic Local Search (LAHC).
+* [**SciSci-BERT**](https://github.com/jhonatangs/scisci-bert): Academic research applying SciBERT language models and HDBSCAN clustering for semantic space validation and collaboration network analysis in Brazilian scientific publications.
+
+---
+
+### 📫 Connect
+Feel free to explore my repositories or reach out for engineering collaborations. I am always open to discussing complex challenges across Data Engineering, AI/ML systems, and Software Architecture.
